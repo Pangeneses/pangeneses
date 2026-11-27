@@ -1,0 +1,49 @@
+import "./stack.component.css";
+
+import profile from "../../assets/Profile.png";
+
+const skills = [
+  {
+    title: "Systems Development",
+    text: "I have worked on developing my own API framework, real-time rendering engines, game architecture, full-stack platforms, ERP, and self-hosted infrastructure. I aim to understand every layer, from the code to the GPU to the network edge.",
+  },
+  {
+    title: "Research and Business",
+    text: "I have completed a BA in Economics and Philosophy, a Diploma of Science and am completing a 2 year Technology Diploma in Software Development. In total I have over 300cr. in topics such as Math, Physics, Biology, Fine Art, and Political Science.",
+  },
+  {
+    title: "Industrial Production",
+    text: "I have 15 years industrial, with 10 years in CNC and machining, welding, and architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
+  },
+  {
+    title: "Visual Arts",
+    text: "I have a digital arts background. I have a 2 year Game Design Diploma from VFS. I've 3D modeled and worked with raster and vector imaging since the 90's. I have spent time in photography and painting. I care how things look as much as how they work.",
+  },
+];
+
+function Stack() {
+  return (
+    <div className="stack-container">
+      <div className="stack-img">
+        <img className="stack-profile" src={profile} />
+      </div>
+      <div className="stack-body">
+        <div className="stack-intro">
+          Pangeneses translates to All Creations. This is where my projects 
+          come together — software, research, development. I build
+          everything from rendering engines to the servers this site runs on.
+        </div>
+        <div className="stack-skills">
+          {skills.map((skill) => (
+            <div key={skill.title} className="stack-skill">
+              <div className="stack-skill-title">{skill.title}</div>
+              <div className="stack-skill-text">{skill.text}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Stack;

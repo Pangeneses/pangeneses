@@ -13,7 +13,7 @@ const skills = [
   },
   {
     title: "Industrial Production",
-    text: "I have 15 years industrial, with 10 years in CNC and machining, welding, architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
+    text: "I have 15 years industrial, with 10 years in CNC and machining, welding, and architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
   },
   {
     title: "Visual Arts",
