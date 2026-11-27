@@ -13,7 +13,7 @@ const skills = [
   },
   {
     title: "Industrial Production",
-    text: "I have 10 years in CNC and machining, welding, architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
+    text: "I have 15 years industrial and 10 years in CNC and machining, welding, architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
   },
   {
     title: "Visual craft",
@@ -30,7 +30,7 @@ function About() {
       <div className="about-body">
         <div className="about-intro">
           Pangeneses translates to All Creations. This is where my projects 
-          comes together — software, research, development. I build
+          come together — software, research, development. I build
           everything from rendering engines to the servers this site runs on.
         </div>
         <div className="about-skills">
@@ -40,12 +40,6 @@ function About() {
               <div className="about-skill-text">{skill.text}</div>
             </div>
           ))}
-        </div>
-        <div className="about-intro">
-          I've been writing code for over thirty years. In that time I spent 
-          fifteen of those years as an industrial machinist and welder. Both trades
-          taught me the same thing: understand the whole system, measure twice,
-          and build to last.
         </div>
       </div>
     </div>

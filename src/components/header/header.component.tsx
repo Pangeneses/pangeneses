@@ -3,9 +3,11 @@ import './header.component.css'
 import emblem from "../../assets/Emblem.webp";
 
 const sections = [
-  { id: 'landing', label: 'Home' },
+  { id: 'contact', label: 'Contact' },
   { id: 'projects', label: 'Projects' },
+  { id: 'stack', label: 'Stack' },
   { id: 'about', label: 'About' },
+  { id: 'landing', label: 'Home' },
 ]
 
 function Header() {
