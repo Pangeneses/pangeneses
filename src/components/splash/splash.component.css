@@ -1,0 +1,34 @@
+.splash-container {
+  position: relative;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(35, 35, 35);
+  pointer-events: none;
+}
+
+.splash-image {
+    flex: 1;
+    object-fit: contain;
+    max-width: 100%;
+}
+
+.splash-pangeneses {
+    position: absolute;
+    top: 30%;
+    height: 30rem;
+    left: 50%;
+    width: 30rem;
+    transform: translate(-55%, -50%);
+}
+
+.splash-chevrons-down {
+    position: absolute;
+    top: 60%;
+    height: 15rem;
+    left: 50%;
+    width: 15rem;
+    transform: translate(-50%, -50%);
+}
