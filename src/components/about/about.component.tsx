@@ -9,15 +9,15 @@ const skills = [
   },
   {
     title: "Research and Business",
-    text: "I have completed a BA in Economics and Philosophy, I'm completing a 2 year Technology Diploma in Software Development, and have a 2 year Game Design Diploma from VFS. In total I have over 300cr. in topics such as Math, Physics, Biology, Fine Art, and Political Science.",
+    text: "I have completed a BA in Economics and Philosophy, a Diploma of Science and am completing a 2 year Technology Diploma in Software Development. In total I have over 300cr. in topics such as Math, Physics, Biology, Fine Art, and Political Science.",
   },
   {
     title: "Industrial Production",
-    text: "I have 15 years industrial and 10 years in CNC and machining, welding, architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
+    text: "I have 15 years industrial, with 10 years in CNC and machining, welding, architectural millwork. I am fluent in tolerances, finishes, materials and processes. I have extensively used various CAD packages including AutoCAD and Fusion.",
   },
   {
-    title: "Visual craft",
-    text: "I have a fine-art background. I've engaged in 3D modelling since 1997, and work in photography and painting. I care how things look as much as how they work.",
+    title: "Visual Arts",
+    text: "I have a digital arts background. I have a 2 year Game Design Diploma from VFS. I've 3D modeled and worked with raster and vector imaging since the 90's. I have spent time in photography and painting. I care how things look as much as how they work.",
   },
 ];
 
