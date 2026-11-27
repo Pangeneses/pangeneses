@@ -7,7 +7,7 @@ const sections = [
   { id: 'projects', label: 'Projects' },
   { id: 'stack', label: 'Stack' },
   { id: 'about', label: 'About' },
-  { id: 'landing', label: 'Home' },
+  { id: 'splash', label: 'Home' },
 ]
 
 function Header() {

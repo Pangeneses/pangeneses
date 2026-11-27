@@ -3,7 +3,6 @@
   inset: 0;
   height: 50rem;
   width: 100%;
-  padding: 5rem;
   pointer-events: none;
 }
 
@@ -12,7 +11,7 @@
     top: 50%;
     height: 30rem;
     left: 50%;
-    transform: translate(-100%, 10%);
+    transform: translate(-100%, -50%);
     width: 45rem;
     display: flex;
     flex-direction: row;
@@ -30,8 +29,9 @@
 .about-body {
     position: absolute;
     top: 50%;
-    height: 45rem;
+    height: auto;
     left: 50%;
+    transform: translate(0%, -50%);
     width: 30rem;
     font: 1.25rem;
     display: flex;
