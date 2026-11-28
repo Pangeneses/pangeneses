@@ -1,6 +1,6 @@
 import "./about.component.css";
 
-import profile from "../../assets/Profile.png";
+import profile from "../../../assets/Profile.png";
 
 const skills = [
   {

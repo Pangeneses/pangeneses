@@ -1,6 +1,6 @@
 import "./footer.component.css";
 
-import banner from "../../assets/Footer Banner.webp";
+import banner from "../../../assets/Footer Banner.webp";
 
 import { SiIndeed, SiBluesky, SiYoutube, SiReddit, SiInstagram } from "react-icons/si";
 

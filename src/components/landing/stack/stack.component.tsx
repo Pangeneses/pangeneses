@@ -1,6 +1,6 @@
 import "./stack.component.css";
 
-import banner from "../../assets/Circuit Banner.webp"
+import banner from "../../../assets/Circuit Banner.webp"
 
 const skills = [
   {

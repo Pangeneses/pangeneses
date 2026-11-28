@@ -1,11 +1,11 @@
 import "./landing.page.css";
 
-import Header from "../../components/header/header.component";
-import Splash from "../../components/splash/splash.component";
-import About from "../../components/about/about.component";
-import Stack from "../../components/stack/stack.component";
-import Projects from "../../components/projects/projects.component";
-import Footer from "../../components/footer/footer.component";
+import Header from "../../components/landing/header/header.component";
+import Splash from "../../components/landing/splash/splash.component";
+import About from "../../components/landing/about/about.component";
+import Stack from "../../components/landing/stack/stack.component";
+import Projects from "../../components/landing/projects/projects.component";
+import Footer from "../../components/landing/footer/footer.component";
 
 function LandingPage() {
   return (
@@ -13,7 +13,7 @@ function LandingPage() {
       <div className="landing-header">
         <Header />
       </div>
-      <div className="landing-section"  id="splash">
+      <div className="landing-section" id="splash">
         <Splash />
       </div>
       <div className="landing-section" id="about">

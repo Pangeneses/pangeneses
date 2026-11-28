@@ -1,0 +1,69 @@
+import "./projects.component.css";
+
+import Preview from "../../widgets/preview/preview.component";
+
+const placeholder =
+  "data:image/svg+xml;utf8," +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><rect width="320" height="200" fill="rgb(50,50,55)"/><text x="160" y="108" font-family="sans-serif" font-size="18" fill="rgb(120,120,130)" text-anchor="middle">Image</text></svg>',
+  );
+
+import project001 from "../../../assets/project 001.webp";
+import project002 from "../../../assets/project 002.webp";
+import project003 from "../../../assets/project 003.webp";
+
+const projects = [
+  {
+    title: "houseofreddragon.com",
+    description:
+      "House of Red Dragon — a creative platform for photo albums, video, live streaming and a shop. Angular, Fastify and MongoDB, with WebRTC streaming via mediasoup.",
+    image: project001,
+    to: "/projects/one",
+  },
+  {
+    title: "pangeneses.com",
+    description:
+      "This site: a static React + TypeScript build with custom WebGL components.",
+    image: project002,
+    to: "/projects/two",
+  },
+  {
+    title: "Iridium Engine",
+    description:
+      "A C++20 Vulkan rendering engine with an embedded Chromium UI, built for scenes, fields and simulation. glTF scenes, normal mapping, and a modular JSON-piped server architecture.",
+    image: project003,
+    to: "/projects/three",
+  },
+  {
+    title: "Project Four",
+    description: "Short description of the project.",
+    image: placeholder,
+    to: "/projects/four",
+  },
+  {
+    title: "Project Five",
+    description: "Short description of the project.",
+    image: placeholder,
+    to: "/projects/five",
+  },
+  {
+    title: "Project Six",
+    description: "Short description of the project.",
+    image: placeholder,
+    to: "/projects/six",
+  },
+];
+
+function Projects() {
+  return (
+    <div className="projects-container">
+      <div className="projects-grid">
+        {projects.map((project) => (
+          <Preview key={project.to} {...project} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default Projects;

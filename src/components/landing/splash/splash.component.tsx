@@ -1,8 +1,8 @@
 import "./splash.component.css";
 
-import landing from "../../assets/Landing.webp";
-import pangeneses from "../../assets/Pangeneses.webm";
-import double_chevron from "../../assets/Double Chevron.webp";
+import landing from "../../../assets/Landing.webp";
+import pangeneses from "../../../assets/Pangeneses.webm";
+import double_chevron from "../../../assets/Double Chevron.webp";
 
 function Splash() {
   return (

@@ -1,6 +1,6 @@
 import './header.component.css'
 
-import emblem from "../../assets/Emblem.webp";
+import emblem from "../../../assets/Emblem.webp";
 
 const sections = [
   { id: 'contact', label: 'Contact' },
