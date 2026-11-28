@@ -29,7 +29,7 @@ function About() {
       </div>
       <div className="about-body">
         <div className="about-intro">
-          Pangeneses translates to All Creations. This is where my projects 
+          Pangeneses from Greek translates to All Creations. This is where my projects 
           come together — software, research, development. I build
           everything from rendering engines to the servers this site runs on.
         </div>

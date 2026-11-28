@@ -2,6 +2,36 @@ import "./footer.component.css";
 
 import banner from "../../assets/Footer Banner.webp";
 
+import { SiIndeed, SiBluesky, SiYoutube, SiReddit, SiInstagram } from "react-icons/si";
+
+const follow = [
+  {
+    label: "Indeed",
+    href: "https://www.linkedin.com/in/entangledlogic/",
+    Icon: SiIndeed,
+  },
+  {
+    label: "Bluesky",
+    href: "https://bsky.app/profile/entangled-logic.bsky.social",
+    Icon: SiBluesky,
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@Entangled-Logic",
+    Icon: SiYoutube,
+  },
+  {
+    label: "Reddit",
+    href: "https://www.reddit.com/user/Ok-Extreme-2803/",
+    Icon: SiReddit,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/houseofreddragon/",
+    Icon: SiInstagram,
+  },
+];
+
 function Footer() {
   function scrollTo(id: string) {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -31,6 +61,24 @@ function Footer() {
           TOP
         </div>
         <div className="footer-pangeneses">© 2026 Pangeneses</div>
+      </div>
+      <div className="footer-follow">
+        <div className="footer-follow-title">Follow</div>
+        <div className="footer-follow-icons">
+          {follow.map((item) => (
+            <a
+              key={item.label}
+              className="footer-follow-link"
+              href={item.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={item.label}
+              title={item.label}
+            >
+              <item.Icon className="footer-follow-ico" />
+            </a>
+          ))}
+        </div>
       </div>
     </div>
   );

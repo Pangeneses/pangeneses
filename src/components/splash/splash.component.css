@@ -18,10 +18,10 @@
 .splash-pangeneses {
     position: absolute;
     top: 30%;
-    height: 30rem;
+    height: 40rem;
     left: 50%;
-    width: 30rem;
-    transform: translate(-55%, -50%);
+    width: 40rem;
+    transform: translate(-58%, -50%);
 }
 
 .splash-chevrons-down {

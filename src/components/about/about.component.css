@@ -33,8 +33,7 @@
     height: auto;
     left: 50%;
     transform: translate(0%, -50%);
-    width: 30rem;
-    font: 1.25rem;
+    width: 45rem;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -44,7 +43,7 @@
 .about-intro {
     flex: 0 0 auto;
     min-height: 0;
-
+    font-size: 1.25rem;
 }
 
 .about-skills {
@@ -70,5 +69,5 @@
 }
 
 .about-skill-text {
-
+    font-size: 1.25rem;
 }

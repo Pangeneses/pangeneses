@@ -22,27 +22,27 @@
 }
 
 .footer-contact {
-    position: absolute;
-    top: 4rem;
-    left: 4rem;
-    height: auto;
-    width: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+  position: absolute;
+  top: 4rem;
+  left: 4rem;
+  height: auto;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 .footer-name {
-    flex: 0 0 2rem;
-    font-size: 2rem;
-    font-weight: 600;
-    color: black;
+  flex: 0 0 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+  color: black;
 }
 
 .footer-address {
-    flex: 0 0 1.5rem;
-    font-size: 1.5rem;
-    color: black;
+  flex: 0 0 1.5rem;
+  font-size: 1.5rem;
+  color: black;
 }
 
 .footer-email {
@@ -55,25 +55,25 @@
 }
 
 .footer-copyright {
-    position: absolute;
-    top: 50%;
-    height: 100%;
-    left: 50%;
-    width: 35rem;;
-    transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  height: 100%;
+  left: 50%;
+  width: 35rem;
+  transform: translate(-50%, -50%);
 }
 
 .footer-top {
-    position: absolute;
-    font-size: 2rem;
-    top: 55%;
-    left: 50%;
-    width: 30rem;;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    transform: translate(-50%, 0%);
-    color: black;
+  position: absolute;
+  font-size: 2rem;
+  top: 55%;
+  left: 50%;
+  width: 30rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  transform: translate(-50%, 0%);
+  color: black;
 }
 
 .footer-top:hover {
@@ -81,14 +81,53 @@
 }
 
 .footer-pangeneses {
-    position: absolute;
-    font-size: 3rem;
-    top: 85%;
-    left: 50%;
-    width: 30rem;;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    transform: translate(-50%, 0%);
-    color: black;
+  position: absolute;
+  font-size: 3rem;
+  top: 85%;
+  left: 50%;
+  width: 30rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  transform: translate(-50%, 0%);
+  color: black;
+}
+
+.footer-follow {
+  position: absolute;
+  bottom: 0rem;
+  right: 4rem;
+  height: auto;
+  width: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+}
+
+.footer-follow-title {
+  flex: 1;
+  height: 2rem;
+  font-size: 2rem;
+  color: black;
+}
+
+.footer-follow-icons {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.footer-follow-link {
+  color: black;
+  line-height: 0;
+}
+
+.footer-follow-ico {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.footer-follow-link:hover {
+  color: rgb(255, 82, 66);
 }

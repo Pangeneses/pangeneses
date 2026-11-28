@@ -23,6 +23,7 @@
 
 .header-item {
     flex: 0 0 10rem;
+    font-size: 1.5rem;
     cursor: pointer;
 }
 
