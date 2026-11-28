@@ -51,6 +51,9 @@ function Stack() {
           </div>
         ))}
       </div>
+      <div className="stack-img">
+        <img className="stack-banner" src={banner} />
+      </div>
     </div>
   );
 }

@@ -1,0 +1,41 @@
+.preview-container {
+  position: relative;
+  cursor: pointer;
+}
+
+.preview-container:hover {
+    top: -1rem;
+}
+
+.preview-border {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.preview-content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: rgb(25, 25, 25);
+}
+
+.preview-image {
+  flex: 0 0 50%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.preview-title {
+  padding: 1rem 1rem 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.preview-description {
+  padding: 0 1rem 1rem;
+  white-space: pre-line;
+  color: #cccdd2;
+}

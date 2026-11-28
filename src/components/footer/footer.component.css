@@ -1,0 +1,94 @@
+.footer-container {
+  position: relative;
+  inset: 0;
+  height: 15rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.stack-img {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.stack-banner {
+  flex: 1;
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.footer-contact {
+    position: absolute;
+    top: 4rem;
+    left: 4rem;
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-name {
+    flex: 0 0 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+    color: black;
+}
+
+.footer-address {
+    flex: 0 0 1.5rem;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.footer-email {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-email:hover {
+  text-decoration: underline;
+}
+
+.footer-copyright {
+    position: absolute;
+    top: 50%;
+    height: 100%;
+    left: 50%;
+    width: 35rem;;
+    transform: translate(-50%, -50%);
+}
+
+.footer-top {
+    position: absolute;
+    font-size: 2rem;
+    top: 55%;
+    left: 50%;
+    width: 30rem;;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    transform: translate(-50%, 0%);
+    color: black;
+}
+
+.footer-top:hover {
+  text-decoration: underline;
+}
+
+.footer-pangeneses {
+    position: absolute;
+    font-size: 3rem;
+    top: 85%;
+    left: 50%;
+    width: 30rem;;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    transform: translate(-50%, 0%);
+    color: black;
+}

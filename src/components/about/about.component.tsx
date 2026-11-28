@@ -17,7 +17,7 @@ const skills = [
   },
   {
     title: "Visual Arts",
-    text: "I have a digital arts background. I have a 2 year Game Design Diploma from VFS. I've 3D modeled and worked with raster and vector imaging since the 90's. I have spent time in photography and painting. I care how things look as much as how they work.",
+    text: "I have a digital arts background including a 2 year Game Design Diploma from VFS. I've 3D modeled and worked with raster and vector imaging since the 90's. I have spent time in photography and painting. I care how things look as much as how they work.",
   },
 ];
 

@@ -4,6 +4,7 @@
   height: 50rem;
   width: 100%;
   pointer-events: none;
+  border-top: 3px solid black;
 }
 
 .about-img {
