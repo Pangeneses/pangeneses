@@ -8,9 +8,9 @@ const placeholder =
     '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><rect width="320" height="200" fill="rgb(50,50,55)"/><text x="160" y="108" font-family="sans-serif" font-size="18" fill="rgb(120,120,130)" text-anchor="middle">Image</text></svg>',
   );
 
-import project001 from "../../../assets/project 001.webp";
-import project002 from "../../../assets/project 002.webp";
-import project003 from "../../../assets/project 003.webp";
+import project001 from "../../../assets/project001/project 001.webp";
+import project002 from "../../../assets/project002/project 002.webp";
+import project003 from "../../../assets/project003/project 003.webp";
 
 const projects = [
   {
@@ -35,7 +35,7 @@ const projects = [
     to: "/projects/three",
   },
   {
-    title: "Project Four",
+    title: "Chess Web App (Angular)",
     description: "Short description of the project.",
     image: placeholder,
     to: "/projects/four",

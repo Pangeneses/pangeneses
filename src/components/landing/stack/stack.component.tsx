@@ -1,15 +1,15 @@
 import "./stack.component.css";
 
-import banner from "../../../assets/Circuit Banner.webp"
+import banner from "../../../assets/landing/Circuit Banner.webp"
 
 const skills = [
   {
     title: "Languages",
-    text: "• C\n• C++\n• C#\n• JavaScript\n• Typescript\n• Python\n• ",
+    text: "• C\n• C++\n• C#\n• JavaScript\n• Typescript\n• Python\n• VBA",
   },
   {
     title: "Front End",
-    text: "• Angular\n• React\n• XAML\n•",
+    text: "• Angular\n• React\n• XAML\n• CEF (Chromium)",
   },
   {
     title: "Back End",
@@ -21,15 +21,15 @@ const skills = [
   },
   {
     title: "Graphics &\n Compute",
-    text: "• DirectX12\n• Vulkan\n• Three.js\n• WebGL",
+    text: "• OpenCL\n• DirectX12\n• Vulkan\n• Three.js\n• WebGL\n• Blender\n• Unreal\n• Source",
   },
   {
     title: "Infrastructure",
-    text: "• Windows 11\n• Ubuntu 26\n• Apache\n• Nginx\n",
+    text: "• Windows 11\n• Ubuntu 26\n• Apache\n• Nginx\n• Cloudflare\n• Cloudflare Tunnel\n• Git",
   },
   {
     title: "Windows",
-    text: "• COM\n• Win32\n• WinRT\n• VBA\n• Navision Dynamics\n• Office",
+    text: "• COM\n• Win32\n• WinRT\n• PowerShell\n• Navision Dynamics\n• Office\n• Azure",
   },
   {
     title: "Industrial",

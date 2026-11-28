@@ -1,0 +1,76 @@
+.about-container {
+  position: relative;
+  inset: 0;
+  height: 70rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.about-img {
+    position: absolute;
+    top: 50%;
+    height: auto;
+    left: 10rem;
+    width: auto;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-title {
+    flex: 1;
+    object-fit: contain;
+    max-width: 70rem;
+    max-height: 100%;
+}
+
+.about-body {
+    position: absolute;
+    top: 50%;
+    height: auto;
+    left: 50%;
+    transform: translate(10%, -50%);
+    width: 60rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.75rem;
+}
+
+.about-intro {
+    flex: 0 0 auto;
+    min-height: 0;
+    font-size: 1.25rem;
+}
+
+.about-skills {
+    flex: 0 0 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+
+}
+
+.about-skill {
+    flex: 0 0 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.about-skill-title {
+    font-size: 2rem;
+
+}
+
+.about-skill-text {
+    font-size: 1.25rem;
+}
+
+.about-link {
+    color: rgb(127, 127, 220);
+}
