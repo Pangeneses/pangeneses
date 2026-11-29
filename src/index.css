@@ -10,6 +10,10 @@ body {
   padding: 0;
 }
 
+html {
+  font-size: calc(100vw * 10.4 / 1920);
+}
+
 body {
   font-family: system-ui, sans-serif;
   background: #0d0f14;
