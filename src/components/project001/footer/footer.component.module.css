@@ -1,7 +1,7 @@
 .footer-container {
   position: relative;
   inset: 0;
-  height: 15rem;
+  height: auto;
   width: 100%;
   border-top: 3px solid black;
 }
@@ -23,8 +23,8 @@
 
 .footer-contact {
   position: absolute;
-  top: 4rem;
-  left: 4rem;
+  top: 2rem;
+  left: 5rem;
   height: auto;
   width: auto;
   display: flex;
@@ -66,7 +66,7 @@
 .footer-top {
   position: absolute;
   font-size: 2rem;
-  top: 55%;
+  top: 6rem;
   left: 50%;
   width: 30rem;
   display: flex;
@@ -83,7 +83,7 @@
 .footer-pangeneses {
   position: absolute;
   font-size: 3rem;
-  top: 85%;
+  top: 10rem;
   left: 50%;
   width: 30rem;
   display: flex;
@@ -95,7 +95,7 @@
 
 .footer-follow {
   position: absolute;
-  bottom: 0rem;
+  bottom: 2rem;
   right: 4rem;
   height: auto;
   width: auto;

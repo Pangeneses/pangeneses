@@ -1,7 +1,7 @@
 .shop-container {
   position: relative;
   inset: 0;
-  height: 70rem;
+  height: 60rem;
   width: 100%;
   border-top: 3px solid black;
 }
@@ -10,7 +10,7 @@
   position: absolute;
   top: 50%;
   height: auto;
-  left: 10rem;
+  left: 5rem;
   width: auto;
   transform: translateY(-50%);
   display: flex;
@@ -22,7 +22,7 @@
 .shop-img {
   flex: 1;
   object-fit: contain;
-  max-width: 130rem;
+  max-width: 100rem;
   max-height: 100%;
 }
 
@@ -32,7 +32,7 @@
   height: auto;
   left: 50%;
   transform: translate(10%, -50%);
-  width: 60rem;
+  width: 50rem;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -65,11 +65,11 @@
 }
 
 .shop-skill-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .shop-skill-text {
-  font-size: 1.25rem;
+  font-size: 1rem;
 }
 
 .shop-link {

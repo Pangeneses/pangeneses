@@ -1,7 +1,7 @@
 .streaming-container {
   position: relative;
   inset: 0;
-  height: 70rem;
+  height: 60rem;
   width: 100%;
   border-top: 3px solid black;
 }
@@ -10,7 +10,7 @@
   position: absolute;
   top: 50%;
   height: 100%;
-  right: 25rem;
+  right: 10rem;
   width: 35rem;
   transform: translateY(-50%);
   display: flex;
@@ -30,7 +30,7 @@
 .streaming-img {
   flex: 1;
   object-fit: contain;
-  max-width: 35rem;
+  max-width: 25rem;
 }
 
 .streaming-body {
@@ -39,7 +39,7 @@
   height: auto;
   left: 50%;
   transform: translate(-90%, -50%);
-  width: 80rem;
+  width: 60rem;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -72,11 +72,11 @@
 }
 
 .streaming-skill-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
 }
 
 .streaming-skill-text {
-  font-size: 1.25rem;
+  font-size: 1rem;
 }
 
 .streaming-link {

@@ -28,8 +28,8 @@
 
 .media-body {
   position: absolute;
-  font-size: 1.5rem;
-  bottom: 8rem;
+  font-size: 1.25rem;
+  bottom: 10rem;
   left: 50%;
   width: 70rem;
   transform: translate(-50%);
