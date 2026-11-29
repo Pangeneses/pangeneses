@@ -1,4 +1,5 @@
 import styles from "./accounts.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 
 import accounts from "../../../assets/project001/project 001-account.webp";
 
@@ -42,6 +43,7 @@ function Accounts() {
         </div>
       </div>
       <div className={styles["accounts-body"]}>
+        <Frame />
         <div className={styles["accounts-skills"]}>
           {skills.map((skill) => (
             <div key={skill.title} className={styles["accounts-skill"]}>

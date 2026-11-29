@@ -1,4 +1,5 @@
 import styles from "./server.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 import server from "../../../assets/project001/project 001-server.webp";
 
 const skills = [
@@ -41,6 +42,7 @@ function Server() {
         </div>
       </div>
       <div className={styles["server-body"]}>
+        <Frame />
         <div className={styles["server-skills"]}>
           {skills.map((skill) => (
             <div key={skill.title} className={styles["server-skill"]}>

@@ -1,4 +1,5 @@
 import styles from "./streaming.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 
 import streaming from "../../../assets/project001/project 001-stream.webp";
 
@@ -42,6 +43,7 @@ function Streaming() {
         </div>
       </div>
       <div className={styles["streaming-body"]}>
+        <Frame />
         <div className={styles["streaming-skills"]}>
           {skills.map((skill) => (
             <div key={skill.title} className={styles["streaming-skill"]}>

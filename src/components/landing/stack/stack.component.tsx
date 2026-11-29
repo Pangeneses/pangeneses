@@ -1,4 +1,5 @@
 import styles from "./stack.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 import banner from "../../../assets/landing/Circuit Banner.webp"
 
 const skills = [
@@ -43,6 +44,7 @@ function Stack() {
         <img className={styles["stack-banner"]} src={banner} />
       </div>
       <div className={styles["stack-skills"]}>
+        <Frame />
         {skills.map((skill) => (
           <div key={skill.title} className={styles["stack-skill"]}>
             <div className={styles["stack-skill-title"]}>{skill.title}</div>

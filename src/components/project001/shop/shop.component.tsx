@@ -1,4 +1,5 @@
 import styles from "./shop.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 
 import shop from "../../../assets/project001/project 001-shop.webp";
 
@@ -41,6 +42,7 @@ function Shop() {
         </div>
       </div>
       <div className={styles["shop-body"]}>
+        <Frame />
         <div className={styles["shop-skills"]}>
           {skills.map((skill) => (
             <div key={skill.title} className={styles["shop-skill"]}>

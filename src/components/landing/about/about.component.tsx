@@ -1,4 +1,5 @@
 import styles from "./about.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 import profile from "../../../assets/landing/Profile.png";
 
 const skills = [
@@ -27,6 +28,7 @@ function About() {
         <img className={styles["about-profile"]} src={profile} />
       </div>
       <div className={styles["about-body"]}>
+        <Frame />
         <div className={styles["about-intro"]}>
           Pangeneses from Greek translates to All Creations. This is where my projects 
           come together — software, research, development. I build

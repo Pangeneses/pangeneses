@@ -1,4 +1,5 @@
 import styles from "./articles.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 
 import articles from "../../../assets/project001/project 001-articles.webp";
 
@@ -42,6 +43,7 @@ function Articles() {
         </div>
       </div>
       <div className={styles["articles-body"]}>
+        <Frame />
         <div className={styles["articles-intro"]}></div>
         <div className={styles["articles-skills"]}>
           {skills.map((skill) => (

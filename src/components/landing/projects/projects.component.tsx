@@ -1,4 +1,5 @@
 import styles from "./projects.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 import Preview from "../../widgets/preview/preview.component";
 
 const placeholder =
@@ -57,6 +58,7 @@ function Projects() {
   return (
     <div className={styles["projects-container"]}>
       <div className={styles["projects-grid"]}>
+        <Frame />
         {projects.map((project) => (
           <Preview key={project.to} {...project} />
         ))}

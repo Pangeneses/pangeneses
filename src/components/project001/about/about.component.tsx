@@ -1,4 +1,5 @@
 import styles from "./about.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 import about from "../../../assets/project001/project 001.webp";
 
 function About() {
@@ -14,6 +15,7 @@ function About() {
         </div>
       </div>
       <div className={styles["about-body"]}>
+        <Frame />
         <div className={styles["about-p"]}>
           House of Red Dragon (<a
             className={styles["about-link"]}

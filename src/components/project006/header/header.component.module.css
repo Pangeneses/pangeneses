@@ -17,14 +17,14 @@
   align-items: center;
   justify-content: flex-start;
   padding: 0 2rem;
-  background: rgba(13, 15, 20, 0.85);
+  background-color: rgba(19, 19, 19, 0.712);
   pointer-events: auto;
 }
 
 .header-item {
-    flex: 0 0 10rem;
-    font-size: 1.5rem;
-    cursor: pointer;
+  flex: 0 0 10rem;
+  font-size: 1.5rem;
+  cursor: pointer;
 }
 
 .header-item:hover {
@@ -32,9 +32,9 @@
 }
 
 .header-emblem {
-    position: absolute;
-    object-fit: contain;
-    top: 2.5rem;
-    left: 2.5rem;
-    width: 10rem;
+  position: absolute;
+  object-fit: contain;
+  top: 2.5rem;
+  left: 2.5rem;
+  width: 10rem;
 }

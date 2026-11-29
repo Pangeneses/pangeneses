@@ -1,4 +1,5 @@
 import styles from "./media.component.module.css";
+import Frame from "../../widgets/frame/frame.component";
 
 import media from "../../../assets/project001/project 001.webp";
 
@@ -6,6 +7,7 @@ function Media() {
   return (
     <div className={styles["media-container"]}>
       <div className={styles["media-body"]}>
+        <Frame />
         Photo galleries, videos, and music albums each have their own UI/UX.
         Guest users may index through posts by an influencer and can share deep
         links with friends. Influencers can freely enter edit mode, and post or

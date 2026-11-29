@@ -9,6 +9,7 @@ import Streaming from "../../components/project001/streaming/streaming.component
 import Shop from "../../components/project001/shop/shop.component";
 import Accounts from "../../components/project001/accounts/accounts.component";
 import Server from "../../components/project001/server/server.component";
+import Footer from "../../components/project001/footer/footer.component";
 
 function Project001Page() {
   return (
@@ -39,6 +40,9 @@ function Project001Page() {
       </div>
       <div className={styles["project001-section"]} id="server">
         <Server />
+      </div>
+      <div className={styles["landing-section"]} id="contact">
+        <Footer />
       </div>
     </div>
   );
