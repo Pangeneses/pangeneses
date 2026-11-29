@@ -1,5 +1,4 @@
-import './header.component.css'
-
+import styles from './header.component.module.css';
 import { useNavigate } from "react-router";
 
 import emblem from "../../../assets/Emblem.webp";
@@ -20,12 +19,12 @@ function Header() {
   const navigate = useNavigate();
 
   return (
-    <div className="header-container">
-      <div className="header-index">
+    <div className={styles["header-container"]}>
+      <div className={styles["header-index"]}>
         {sections.map((section) => (
           <div
             key={section.id}
-            className="header-item"
+            className={styles["header-item"]}
             onClick={() =>
               section.id === "splash" ? navigate("/") : scrollTo(section.id)
             }
@@ -34,7 +33,7 @@ function Header() {
           </div>
         ))}
       </div>
-      <img className="header-emblem" src={emblem} />
+      <img className={styles["header-emblem"]} src={emblem} />
     </div>
   )
 }

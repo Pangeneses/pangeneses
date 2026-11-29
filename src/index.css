@@ -15,3 +15,46 @@ body {
   background: #0d0f14;
   color: #e6e8ee;
 }
+
+.zoomable {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  cursor: zoom-in;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.zoomable img {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.zoomable:hover img {
+  transform: scale(1.03);
+  filter: brightness(1.1);
+}
+
+/* expand icon, top-right corner */
+.zoomable::after {
+  content: "";
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.55) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='15 3 21 3 21 9'/><polyline points='9 21 3 21 3 15'/><line x1='21' y1='3' x2='14' y2='10'/><line x1='3' y1='21' x2='10' y2='14'/></svg>") center / 60% no-repeat;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.zoomable:hover::after {
+  opacity: 1;
+}
+
+img:fullscreen {
+  object-fit: contain;
+  background-color: black;
+  cursor: zoom-out;
+}

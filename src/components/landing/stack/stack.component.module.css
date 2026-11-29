@@ -29,11 +29,14 @@
 
 .stack-skills {
   flex: 0 0 auto;
-  width: 80rem;
+  width: 85rem;
   display: flex;
   flex-direction: row;
-  margin: 5rem 10rem 5rem 17.5rem;
   flex-wrap: wrap;
+  padding: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  background: rgba(13, 15, 20, 0.85);
 }
 
 .stack-skill {

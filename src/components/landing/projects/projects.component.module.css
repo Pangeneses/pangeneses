@@ -13,9 +13,11 @@
 
 .projects-grid {
   flex: 1;
+  max-width: 90rem;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 2rem;
-  max-width: 80rem;
+  padding: 2rem;
+  background: rgba(13, 15, 20, 0.85);
 }

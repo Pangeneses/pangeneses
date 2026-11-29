@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 
-import "./gradient.component.css";
-
+import styles from "./gradient.component.module.css";
 import { type GradientStop } from "../../../services/svg.service";
 import { GradientPathRenderer } from "./gradient.renderer";
 
@@ -69,7 +68,7 @@ function GradientPath({
     };
   }, [canvasWidth, canvasHeight, path, stops, thickness, fill, dpr, debug]);
 
-  return <canvas ref={canvasRef} className="gradient-path-canvas" />;
+  return <canvas ref={canvasRef} className={styles["gradient-path-canvas"]} />;
 }
 
 export default GradientPath;

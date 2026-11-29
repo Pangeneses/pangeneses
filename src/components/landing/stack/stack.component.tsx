@@ -1,5 +1,4 @@
-import "./stack.component.css";
-
+import styles from "./stack.component.module.css";
 import banner from "../../../assets/landing/Circuit Banner.webp"
 
 const skills = [
@@ -20,7 +19,7 @@ const skills = [
     text: "• MongoDB\n• MySQL\n• PostgreSQL\n• Redis\n• Cap'n Proto\n• RPC\n• Exchange Formats",
   },
   {
-    title: "Graphics &\n Compute",
+    title: "Acceleration",
     text: "• OpenCL\n• DirectX12\n• Vulkan\n• Three.js\n• WebGL\n• Blender\n• Unreal\n• Source",
   },
   {
@@ -39,20 +38,20 @@ const skills = [
 
 function Stack() {
   return (
-    <div className="stack-container">
-      <div className="stack-img">
-        <img className="stack-banner" src={banner} />
+    <div className={styles["stack-container"]}>
+      <div className={styles["stack-img"]}>
+        <img className={styles["stack-banner"]} src={banner} />
       </div>
-      <div className="stack-skills">
+      <div className={styles["stack-skills"]}>
         {skills.map((skill) => (
-          <div key={skill.title} className="stack-skill">
-            <div className="stack-skill-title">{skill.title}</div>
-            <div className="stack-skill-text">{skill.text}</div>
+          <div key={skill.title} className={styles["stack-skill"]}>
+            <div className={styles["stack-skill-title"]}>{skill.title}</div>
+            <div className={styles["stack-skill-text"]}>{skill.text}</div>
           </div>
         ))}
       </div>
-      <div className="stack-img">
-        <img className="stack-banner" src={banner} />
+      <div className={styles["stack-img"]}>
+        <img className={styles["stack-banner"]} src={banner} />
       </div>
     </div>
   );

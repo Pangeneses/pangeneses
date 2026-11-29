@@ -1,61 +1,47 @@
-import "./about.component.css";
-
+import styles from "./about.component.module.css";
 import about from "../../../assets/project001/project 001.webp";
-
-const skills = [
-  {
-    title: "Articles",
-    text: "A choice was made to host html content in a viewer. User writes their article in html and css files and these are rendered in a textarea as a page. This gives users a higher degree of freedom in how their articles present themselves.",
-  },
-  {
-    title: "Gallery, Videos, and Albums",
-    text: "Photo galleries, videos, and music albums each have their own UI/UX. Guest users may index through posts by an influencer and can share deep links with friends. Influencers can freely enter edit mode, and post or edit, and publish content. Content up to 8K video is uploaded to server storage and referenced in the backend schemas.",
-  },
-  {
-    title: "Streaming & Live Chat",
-    text: "Live streams run over WebRTC through a self-hosted mediasoup server. The creator uploads once to server and the server forwards the stream to every viewer in real time. Viewers chat alongside the stream in real time. Every stream is recorded through FFmpeg and archived, so it can be replayed later like any other video.",
-  },
-  {
-    title: "Shop",
-    text: "Creators sell products directly from the site. Listings are shown as a grid of cards, each opening to its own product page. Payment processing can be customized to every influencers needs",
-  },
-  {
-    title: "Accounts",
-    text: "Sign-in runs on its own server. This was originally done to allow a common account for all of Pangeneses. The server Authorization is coded in Fastify. Passwords are encrypted and never passed to users--only ever posted.",
-  },
-  {
-    title: "Back End",
-    text: "The site was designed so that everything fit into a common doc schema. The Express serverdefines the schema in terms of a heading, catagory, subcategory, html | state, css | state, img[], audio[], and video[]. With this articles can be written, media stored, and the site can be navigated using automation.",
-  },
-];
 
 function About() {
   return (
-    <div className="about-container">
-      <div className="about-img">
-        <img className="about-title" src={about} />
+    <div className={styles["about-container"]}>
+      <div className={styles["about-frame"]}>
+        <div className="zoomable">
+          <img
+            className={styles["about-img"]}
+            src={about}
+            onClick={(e) => e.currentTarget.requestFullscreen()}
+          />
+        </div>
       </div>
-      <div className="about-body">
-        <div className="about-intro">
-          House of Red Dragon{" "}
-          <a
-            className="about-link"
+      <div className={styles["about-body"]}>
+        <div className={styles["about-p"]}>
+          House of Red Dragon (<a
+            className={styles["about-link"]}
             href="https://houseofreddragon.com"
             target="_blank"
             rel="noreferrer"
           >
             houseofreddragon.com
-          </a>
-          is an Angular Web App for influencers to host their own content. The
-          app is designed to host both individuals and teams.
+          </a>) is an Angular web app for
+          influencers to host their own content, built for both individual
+          creators and teams. It brings everything a creator publishes into one
+          self-hosted site: hand-written articles, photo galleries, films, music
+          albums, live streams and a shop.
         </div>
-        <div className="about-skills">
-          {skills.map((skill) => (
-            <div key={skill.title} className="about-skill">
-              <div className="about-skill-title">{skill.title}</div>
-              <div className="about-skill-text">{skill.text}</div>
-            </div>
-          ))}
+
+        <div className={styles["about-p"]}>
+          Creators write and publish from editors built into the site, broadcast
+          live to their audience with public chat, and sell products directly
+          from their own storefront. Visitors browse freely, share deep links to
+          anything they like, and sign in with one account that works across
+          every Pangeneses site.
+        </div>
+
+        <div className={styles["about-p"]}>
+          Underneath, every page is the same kind of document, served by a Node
+          backend with its own media storage, a separate sign-in server and a
+          self-hosted WebRTC streaming server, all running on Pangeneses’ own
+          infrastructure.
         </div>
       </div>
     </div>

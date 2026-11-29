@@ -1,5 +1,4 @@
-import "./footer.component.css";
-
+import styles from "./footer.component.module.css";
 import banner from "../../../assets/Footer Banner.webp";
 
 import { SiIndeed, SiBluesky, SiYoutube, SiReddit, SiInstagram } from "react-icons/si";
@@ -38,44 +37,44 @@ function Footer() {
   }
 
   return (
-    <div className="footer-container">
-      <div className="footer-img">
-        <img className="footer-banner" src={banner} />
+    <div className={styles["footer-container"]}>
+      <div className={styles["footer-img"]}>
+        <img className={styles["footer-banner"]} src={banner} />
       </div>
-      <div className="footer-contact">
-        <div className="footer-name">Entangled-Logic Alpha</div>
-        <div className="footer-address">202 - 1655 Barclay St.</div>
-        <div className="footer-address">Vancouver BC V6G 2Y1</div>
-        <div className="footer-address">(604) 910 - 6401</div>
-        <div className="footer-address">
+      <div className={styles["footer-contact"]}>
+        <div className={styles["footer-name"]}>Entangled-Logic Alpha</div>
+        <div className={styles["footer-address"]}>202 - 1655 Barclay St.</div>
+        <div className={styles["footer-address"]}>Vancouver BC V6G 2Y1</div>
+        <div className={styles["footer-address"]}>(604) 910 - 6401</div>
+        <div className={styles["footer-address"]}>
           <a
-            className="footer-email"
+            className={styles["footer-email"]}
             href="mailto:entangledlogic.alpha@gmail.com"
           >
             entangledlogic.alpha@gmail.com
           </a>
         </div>
       </div>
-      <div className="footer-copyright">
-        <div className="footer-top" onClick={() => scrollTo("splash")}>
+      <div className={styles["footer-copyright"]}>
+        <div className={styles["footer-top"]} onClick={() => scrollTo("splash")}>
           TOP
         </div>
-        <div className="footer-pangeneses">© 2026 Pangeneses</div>
+        <div className={styles["footer-pangeneses"]}>© 2026 Pangeneses</div>
       </div>
-      <div className="footer-follow">
-        <div className="footer-follow-title">Follow</div>
-        <div className="footer-follow-icons">
+      <div className={styles["footer-follow"]}>
+        <div className={styles["footer-follow-title"]}>Follow</div>
+        <div className={styles["footer-follow-icons"]}>
           {follow.map((item) => (
             <a
               key={item.label}
-              className="footer-follow-link"
+              className={styles["footer-follow-link"]}
               href={item.href}
               target="_blank"
               rel="noreferrer"
               aria-label={item.label}
               title={item.label}
             >
-              <item.Icon className="footer-follow-ico" />
+              <item.Icon className={styles["footer-follow-ico"]} />
             </a>
           ))}
         </div>

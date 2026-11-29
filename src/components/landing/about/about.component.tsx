@@ -1,5 +1,4 @@
-import "./about.component.css";
-
+import styles from "./about.component.module.css";
 import profile from "../../../assets/landing/Profile.png";
 
 const skills = [
@@ -23,21 +22,21 @@ const skills = [
 
 function About() {
   return (
-    <div className="about-container">
-      <div className="about-img">
-        <img className="about-profile" src={profile} />
+    <div className={styles["about-container"]}>
+      <div className={styles["about-img"]}>
+        <img className={styles["about-profile"]} src={profile} />
       </div>
-      <div className="about-body">
-        <div className="about-intro">
+      <div className={styles["about-body"]}>
+        <div className={styles["about-intro"]}>
           Pangeneses from Greek translates to All Creations. This is where my projects 
           come together — software, research, development. I build
           everything from rendering engines to the servers this site runs on.
         </div>
-        <div className="about-skills">
+        <div className={styles["about-skills"]}>
           {skills.map((skill) => (
-            <div key={skill.title} className="about-skill">
-              <div className="about-skill-title">{skill.title}</div>
-              <div className="about-skill-text">{skill.text}</div>
+            <div key={skill.title} className={styles["about-skill"]}>
+              <div className={styles["about-skill-title"]}>{skill.title}</div>
+              <div className={styles["about-skill-text"]}>{skill.text}</div>
             </div>
           ))}
         </div>

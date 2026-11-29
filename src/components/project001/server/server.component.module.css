@@ -1,0 +1,76 @@
+.server-container {
+  position: relative;
+  inset: 0;
+  height: 70rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.server-frame {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  right: 10rem;
+  width: auto;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.server-img {
+  flex: 1;
+  object-fit: contain;
+  max-width: 70rem;
+  max-height: 100%;
+}
+
+.server-body {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  left: 50%;
+  transform: translate(-110%, -50%);
+  width: 60rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  padding: 2rem;
+  background-color: rgba(19, 19, 19, 0.712);
+}
+
+.server-intro {
+  flex: 0 0 auto;
+  min-height: 0;
+  font-size: 1.25rem;
+}
+
+.server-skills {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.server-skill {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.server-skill-title {
+  font-size: 2rem;
+}
+
+.server-skill-text {
+  font-size: 1.25rem;
+}
+
+.server-link {
+  color: rgb(127, 127, 220);
+}

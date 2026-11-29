@@ -1,0 +1,23 @@
+.project004-container {
+  position: fixed;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  background-color: rgb(35, 35, 35);
+}
+
+.project004-section {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.project004-header {
+  position: absolute;
+  inset: 0;
+  height: 20rem;
+  z-index: 100;
+}

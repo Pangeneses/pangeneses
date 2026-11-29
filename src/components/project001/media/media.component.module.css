@@ -1,0 +1,38 @@
+.media-container {
+  position: relative;
+  inset: 0;
+  height: 70rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.media-frame {
+  position: absolute;
+  top: 10rem;
+  height: auto;
+  left: 50%;
+  width: auto;
+  transform: translate(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-img {
+  flex: 1;
+  object-fit: contain;
+  max-width: 70rem;
+  max-height: 100%;
+}
+
+.media-body {
+  position: absolute;
+  font-size: 1.5rem;
+  bottom: 8rem;
+  left: 50%;
+  width: 70rem;
+  transform: translate(-50%);
+  padding: 2rem;
+  background-color: rgba(19, 19, 19, 0.712);
+}

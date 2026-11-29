@@ -1,5 +1,4 @@
-import "./landing.page.css";
-
+import styles from "./landing.page.module.css";
 import Header from "../../components/landing/header/header.component";
 import Splash from "../../components/landing/splash/splash.component";
 import About from "../../components/landing/about/about.component";
@@ -9,23 +8,23 @@ import Footer from "../../components/landing/footer/footer.component";
 
 function LandingPage() {
   return (
-    <div className="landing-container">
-      <div className="landing-header">
+    <div className={styles["landing-container"]}>
+      <div className={styles["landing-header"]}>
         <Header />
       </div>
-      <div className="landing-section" id="splash">
+      <div className={styles["landing-section"]} id="splash">
         <Splash />
       </div>
-      <div className="landing-section" id="about">
+      <div className={styles["landing-section"]} id="about">
         <About />
       </div>
-      <div className="landing-section" id="stack">
+      <div className={styles["landing-section"]} id="stack">
         <Stack />
       </div>
-      <div className="landing-section" id="projects">
+      <div className={styles["landing-section"]} id="projects">
         <Projects />
       </div>
-      <div className="landing-section" id="contact">
+      <div className={styles["landing-section"]} id="contact">
         <Footer />
       </div>
     </div>

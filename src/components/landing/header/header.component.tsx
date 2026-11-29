@@ -1,5 +1,4 @@
-import './header.component.css'
-
+import styles from './header.component.module.css';
 import emblem from "../../../assets/Emblem.webp";
 
 const sections = [
@@ -16,19 +15,19 @@ function Header() {
   }
 
   return (
-    <div className="header-container">
-      <div className="header-index">
+    <div className={styles["header-container"]}>
+      <div className={styles["header-index"]}>
         {sections.map((section) => (
           <div
             key={section.id}
-            className="header-item"
+            className={styles["header-item"]}
             onClick={() => scrollTo(section.id)}
           >
             {section.label}
           </div>
         ))}
       </div>
-      <img className="header-emblem" src={emblem} />
+      <img className={styles["header-emblem"]} src={emblem} />
     </div>
   )
 }
