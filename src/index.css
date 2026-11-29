@@ -11,7 +11,7 @@ body {
 }
 
 html {
-  font-size: calc(100vw * 10.4 / 1920);
+  font-size: calc(100vw * 16 / 1920);
 }
 
 body {
