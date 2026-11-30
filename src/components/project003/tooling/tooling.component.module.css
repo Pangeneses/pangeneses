@@ -1,0 +1,77 @@
+.tooling-container {
+  position: relative;
+  inset: 0;
+  height: 60rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.tooling-frame {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  left: 10rem;
+  width: auto;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.tooling-img {
+  flex: 1;
+  object-fit: contain;
+  max-width: 50rem;
+  max-height: 100%;
+}
+
+.tooling-body {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  left: 50%;
+  transform: translate(10%, -50%);
+  width: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  padding: 2rem;
+  background-color: rgba(19, 19, 19, 0.712);
+  border-radius: 24px;
+}
+
+.tooling-intro {
+  flex: 0 0 auto;
+  min-height: 0;
+  font-size: 1.25rem;
+}
+
+.tooling-skills {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tooling-skill {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tooling-skill-title {
+  font-size: 1.5rem;
+}
+
+.tooling-skill-text {
+  font-size: 1rem;
+}
+
+.tooling-link {
+  color: rgb(127, 127, 220);
+}

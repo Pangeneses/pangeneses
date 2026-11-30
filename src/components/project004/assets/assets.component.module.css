@@ -1,0 +1,77 @@
+.assets-container {
+  position: relative;
+  inset: 0;
+  height: 60rem;
+  width: 100%;
+  border-top: 3px solid black;
+}
+
+.assets-frame {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  left: 10rem;
+  width: auto;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.assets-img {
+  flex: 1;
+  object-fit: contain;
+  max-width: 50rem;
+  max-height: 100%;
+}
+
+.assets-body {
+  position: absolute;
+  top: 50%;
+  height: auto;
+  left: 50%;
+  transform: translate(10%, -50%);
+  width: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  padding: 2rem;
+  background-color: rgba(19, 19, 19, 0.712);
+  border-radius: 24px;
+}
+
+.assets-intro {
+  flex: 0 0 auto;
+  min-height: 0;
+  font-size: 1.25rem;
+}
+
+.assets-skills {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.assets-skill {
+  flex: 0 0 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.assets-skill-title {
+  font-size: 1.5rem;
+}
+
+.assets-skill-text {
+  font-size: 1rem;
+}
+
+.assets-link {
+  color: rgb(127, 127, 220);
+}

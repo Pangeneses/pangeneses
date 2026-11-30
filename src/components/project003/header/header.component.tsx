@@ -4,9 +4,12 @@ import { useNavigate } from "react-router";
 import emblem from "../../../assets/Emblem.webp";
 
 const sections = [
-  { id: 'contact', label: 'Contact' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'stack', label: 'Stack' },
+  { id: 'compute', label: 'Compute' },
+  { id: 'fields', label: 'Fields' },
+  { id: 'aurum', label: 'Aurum' },
+  { id: 'scene', label: 'Scene' },
+  { id: 'vulkan', label: 'Vulkan' },
+  { id: 'framework', label: 'Framework' },
   { id: 'about', label: 'About' },
   { id: 'splash', label: 'Home' },
 ]

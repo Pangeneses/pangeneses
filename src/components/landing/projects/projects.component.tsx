@@ -1,4 +1,5 @@
 import styles from "./projects.component.module.css";
+
 import Frame from "../../widgets/frame/frame.component";
 import Preview from "../../widgets/preview/preview.component";
 
@@ -11,6 +12,7 @@ const placeholder =
 import project001 from "../../../assets/project001/project 001.webp";
 import project002 from "../../../assets/project002/project 002.webp";
 import project003 from "../../../assets/project003/project 003.webp";
+import project004 from "../../../assets/project004/project 004.webp";
 
 const projects = [
   {
@@ -35,9 +37,10 @@ const projects = [
     to: "/projects/three",
   },
   {
-    title: "Chess Web App (Angular)",
-    description: "Short description of the project.",
-    image: placeholder,
+    title: "Chess Web App",
+    description:
+      "A 3D chess game in Angular and Three.js, with a complete rules engine kept separate from the graphics.",
+    image: project004,
     to: "/projects/four",
   },
   {

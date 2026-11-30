@@ -1,20 +1,16 @@
-import styles from './header.component.module.css';
-
+import styles from "./header.component.module.css";
 import { useNavigate } from "react-router";
 
 import emblem from "../../../assets/Emblem.webp";
 
 const sections = [
-  { id: 'contact', label: 'Contact' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'stack', label: 'Stack' },
-  { id: 'about', label: 'About' },
-  { id: 'splash', label: 'Home' },
-]
+  { id: "about", label: "About" },
+  { id: "splash", label: "Home" },
+];
 
 function Header() {
   function scrollTo(id: string) {
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   }
 
   const navigate = useNavigate();
@@ -36,7 +32,7 @@ function Header() {
       </div>
       <img className={styles["header-emblem"]} src={emblem} />
     </div>
-  )
+  );
 }
 
-export default Header
+export default Header;
