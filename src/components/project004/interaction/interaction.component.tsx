@@ -5,20 +5,20 @@ import interactionImg from "../../../assets/project004/project 004-interaction.w
 
 const skills = [
   {
-    title: "Tile Picking",
-    text: "A raycast from the pointer finds which tile model it's over, every time the mouse moves, and the tile's own name says which square that is.",
+    title: "Picking",
+    text: "Every time the mouse moves, a raycast finds the tile or piece under the pointer and climbs to the model that carries a square name. Pointing at a piece counts as pointing at its square.",
   },
   {
     title: "Shared Square Names",
-    text: "Tiles are named a1 to h8, and the rules engine takes moves in the same form — e2 to e4 — so a click on the board goes straight into the rules with no translation.",
+    text: "Tiles and pieces are named a1 to h8, and the rules engine takes moves in the same form, e2 to e4, so a click on the board goes straight into the rules.",
   },
   {
-    title: "Legal Targets",
-    text: "The rules engine can list every legal destination for the piece on any square, ready for the board to highlight where a selected piece may go.",
+    title: "Highlighting",
+    text: "Selecting a piece lights its square amber and every legal destination a faint green. Under the pointer, a square glows bright green if the move is legal and red if it isn't.",
   },
   {
     title: "Camera vs Play",
-    text: "Holding Alt hands the mouse to the camera; letting go hands it back to the game, so orbiting the board and moving pieces never fight over the same clicks.",
+    text: "Each mouse button has one job: left plays, middle orbits, right pans, and the wheel zooms. A press only counts as a move if it's the left button and the pointer didn't drag.",
   },
   {
     title: "One Source of Truth",
@@ -26,7 +26,7 @@ const skills = [
   },
   {
     title: "Turns",
-    text: "The rules engine refuses moves by the side not on turn, so the board only answers the player whose move it is.",
+    text: "Only the side on turn can move, and input pauses while a piece is animating. When the player's piece lands, the computer takes its turn, and its move animates through the same path.",
   },
 ];
 
@@ -45,7 +45,8 @@ function Interaction() {
       <div className={styles["interaction-body"]}>
         <Frame />
         <div className={styles["interaction-intro"]}>
-          Playing happens on the board itself. The scene and the rules engine meet at the square names: the 3D view reports which tile the pointer is on, and the rules engine speaks in exactly the same names.
+          Playing happens on the board itself. The scene and the rules engine meet at the square names: the 3D view reports
+          which square the pointer is on, and the rules engine speaks in exactly the same names.
         </div>
         <div className={styles["interaction-skills"]}>
           {skills.map((skill) => (

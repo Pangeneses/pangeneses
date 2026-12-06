@@ -24,6 +24,10 @@
 .header-item {
   flex: 0 0 10rem;
   font-size: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 

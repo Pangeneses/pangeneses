@@ -5,28 +5,28 @@ import roadmapImg from "../../../assets/project004/project 004-roadmap.webp";
 
 const skills = [
   {
-    title: "Moving Pieces",
-    text: "Moving a piece's model when the rules accept a move, lifting it off the board and setting it down on its new square.",
+    title: "Thinking Off-Screen",
+    text: "Moving the computer's search into a Web Worker, so the board keeps animating and responding while the opponent decides its move.",
   },
   {
-    title: "Captures & Special Moves",
-    text: "Removing captured pieces, moving the rook when castling, and swapping in a queen on promotion, all in the 3D view.",
+    title: "A Stronger Opponent",
+    text: "Scoring positions as well as material, rewarding central pieces, development and a safe king, and adding a time limit that searches deeper whenever there's time to spare.",
   },
   {
-    title: "Highlighting",
-    text: "Showing a selected piece's legal squares on the board, using the moves the rules engine already provides.",
+    title: "Play as Black",
+    text: "Letting the player choose a side, with the camera turning to face the board from Black's end.",
+  },
+  {
+    title: "Move History",
+    text: "A move list in standard notation and a tray of captured pieces for each side, with undo built on the same record.",
   },
   {
     title: "Faster Loading",
-    text: "Loading each model once and cloning it for every piece that uses it, rather than loading the same file many times.",
-  },
-  {
-    title: "Computer Opponent",
-    text: "An AI player built on the rules engine, which can search moves on its own without any graphics.",
+    text: "Loading each piece model once and cloning it for every piece that uses it, rather than loading the same file many times.",
   },
   {
     title: "Online Play",
-    text: "Running the same rules engine on a server, so two players can face each other from anywhere.",
+    text: "Running the same rules engine on a server as the referee, so two players can face each other from anywhere.",
   },
 ];
 
@@ -45,7 +45,8 @@ function Roadmap() {
       <div className={styles["roadmap-body"]}>
         <Frame />
         <div className={styles["roadmap-intro"]}>
-          The board, the pieces and the rules are in place. Here's what comes next.
+          The game is playable end to end: full rules, animated moves, highlighting and a computer opponent at three
+          difficulty levels. Here's what comes next.
         </div>
         <div className={styles["roadmap-skills"]}>
           {skills.map((skill) => (

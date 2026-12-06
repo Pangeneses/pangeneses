@@ -6,7 +6,7 @@ import rulesImg from "../../../assets/project004/project 004-rules.webp";
 const skills = [
   {
     title: "The Board",
-    text: "The game is an 8×8 grid of pieces, each just a colour and a type, filled from the standard starting position written in FEN. Where a piece is depends only on its square — never on its name.",
+    text: "The game is an 8×8 grid where each square holds a piece, just a colour and a type, or nothing. Pieces have no identity of their own; the board is the whole state, filled from the standard starting position written in FEN.",
   },
   {
     title: "Moves from Directions",
@@ -14,19 +14,19 @@ const skills = [
   },
   {
     title: "Legal Moves",
-    text: "Every candidate move is tried on the board and kept only if the mover's own king isn't left under attack. That one check handles check, pins and castling through check alike.",
+    text: "Every candidate move is played on the board and kept only if the mover's own king isn't left under attack. That single test covers moving into check, ignoring a check and moving a pinned piece.",
   },
   {
     title: "Special Moves",
-    text: "Castling rights are tracked through every move and capture, en passant is offered for exactly one turn after a double pawn step, and pawns promote on the last rank.",
+    text: "Castling rights are tracked through every move and capture, and a king can't castle out of, through or into check. En passant is offered for exactly one turn after a double pawn step, and pawns promote to a queen on the last rank.",
   },
   {
     title: "Game State",
-    text: "After every move the engine reports whether the side to move is in play, in check, checkmated or stalemated.",
+    text: "After every move the engine reports whether the side to move is in play, in check, checkmated or stalemated, which drives the status line and the computer's turn.",
   },
   {
-    title: "Ready for More",
-    text: "With no graphics inside it, the engine can be unit-tested on its own, and reused unchanged to power a computer opponent or a server for online play.",
+    title: "The Referee",
+    text: "With no graphics inside it, the engine can be tested on its own. The computer opponent searches on its own faster board, but every move it chooses still goes through this engine, so an illegal move can never reach the game.",
   },
 ];
 
@@ -45,7 +45,8 @@ function Rules() {
       <div className={styles["rules-body"]}>
         <Frame />
         <div className={styles["rules-intro"]}>
-          Chess Web App's rules engine is plain TypeScript with no Three.js in it at all. It holds the game as an 8×8 board and answers one question for the 3D view: is this move legal?
+          Chess Web App's rules engine is plain TypeScript with no Three.js in it at all. It holds the game as an 8×8 board,
+          lists the legal moves the 3D view highlights, plays the moves that are made, and reports when the game is over.
         </div>
         <div className={styles["rules-skills"]}>
           {skills.map((skill) => (
