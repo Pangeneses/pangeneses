@@ -6,7 +6,7 @@ import frameworkImg from "../../../assets/project003/project 003-framework.webp"
 const skills = [
   {
     title: "Enlisted Objects",
-    text: "Every object carries four 128-bit identities — its own instance, the interface it was enlisted as, its class, and the module it belongs to — along with who sent it and why. Modules publish their GUIDs in dictionaries, so any identity can be looked up by name.",
+    text: "Every object carries four 128-bit identities — its own instance, the interface it was enlisted as, its class, and the module it belongs to — along with who sent it and why. Modules publish their GUIDs in dictionaries, so any identity can be looked up by name and any name turned back into its GUID.",
   },
   {
     title: "Time-Aware Identity",
@@ -17,12 +17,28 @@ const skills = [
     text: "Any object can be asked for an interface by GUID and hands back a safe, shared pointer to exactly that view of itself, sharing ownership with the original. Code holds contracts, never concrete classes.",
   },
   {
-    title: "Operation Stacks",
-    text: "Work is described as stacks of operations — an operator named by GUID with its operands — and run by patches that map each operator to its implementation. Stacks can be sealed, walked forwards or backwards, and gated: an operation waits until the operands it needs are free, then runs and retires.",
+    title: "Operands and Layouts",
+    text: "Values live in operands, each holding typed values in named slots. Every operand type declares its layout — which slots it has, the type each one takes, and any rule its value must pass — and every write is checked against it. A sealed operand can be read but never changed.",
+  },
+  {
+    title: "Operations",
+    text: "An operation works like an operator in C++: the left-hand operand is the one that changes, the right-hand one is read-only and can carry anything from a number to a whole tagged object. Each operation is named by its operand type and opcode, and a patch maps every pair to the code that runs it.",
+  },
+  {
+    title: "Stacks",
+    text: "Work is a stack of operations with a lifecycle: open while it's filled, sealed, running, then complete or failed, and finally released. Before anything runs, every operation is checked to have an implementation. The run stops at the first failure, and each operation keeps its own result, so a finished stack is a full record of what ran, in order, and where it stopped.",
   },
   {
     title: "The Return System",
-    text: "Every call returns a typed result — success, failure, true, false, out of range, sealed, invalidated and dozens more — each a GUID, carrying the object that produced it and a message. Multi-step work checks each step and stops at the first failure.",
+    text: "Every call returns a typed result — success, failure, true, false, out of range, sealed, invalidated and dozens more — each a GUID, carrying the object that produced it, a message and the time. Results are written once and never change, so they can be trusted as a record.",
+  },
+  {
+    title: "Servers as Modules",
+    text: "Operations are supplied by servers, loaded by name at run time. A host opens the module, calls its factory, and gets back a dispatch interface for creating operands, getting stacks and running them. It never includes the server's code, only the framework's interfaces and the GUIDs the server publishes.",
+  },
+  {
+    title: "Self-Describing Servers",
+    text: "Every server can list each operation it runs, by name. The list is generated from the server's own registrations, so it can never drift from what the server can actually do, and a client turns the names back into GUIDs through the server's dictionaries.",
   },
   {
     title: "Logging",
@@ -48,7 +64,10 @@ function Framework() {
           Underneath every module sits the Iridium Framework, Pangeneses' own
           C++ runtime. Every object in the engine is enlisted with it: it knows
           what the object is, what it can become, when it was created, who it
-          answers to, and how every call it makes turned out.
+          answers to, and how every call it makes turned out. On top of that
+          identity it runs work as data: typed operands, operations and stacks,
+          supplied by servers that are loaded at run time and describe
+          themselves.
         </div>
         <div className={styles["framework-skills"]}>
           {skills.map((skill) => (
