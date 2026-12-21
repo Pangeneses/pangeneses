@@ -13,6 +13,7 @@ import project001 from "../../../assets/project001/project 001.webp";
 import project002 from "../../../assets/project002/project 002.webp";
 import project003 from "../../../assets/project003/project 003.webp";
 import project004 from "../../../assets/project004/project 004.webp";
+import project005 from "../../../assets/project005/project 005.webp";
 
 const projects = [
   {
@@ -44,9 +45,10 @@ const projects = [
     to: "/projects/four",
   },
   {
-    title: "Project Five",
-    description: "Short description of the project.",
-    image: placeholder,
+    title: "Carats",
+    description:
+      "A gem faceting studio in Angular and Three.js. Design a stone cut by cut, ray traced with real optics, scored for light return, and exported as a cutting sheet or STL.",
+    image: project005,
     to: "/projects/five",
   },
   {
