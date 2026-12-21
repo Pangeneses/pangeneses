@@ -7,6 +7,7 @@ import {
   SiYoutube,
   SiReddit,
   SiInstagram,
+  SiFacebook,
 } from "react-icons/si";
 
 const follow = [
@@ -34,6 +35,11 @@ const follow = [
     label: "Instagram",
     href: "https://www.instagram.com/houseofreddragon/",
     Icon: SiInstagram,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61597810344731",
+    Icon: SiFacebook,
   },
 ];
 

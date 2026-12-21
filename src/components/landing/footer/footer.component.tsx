@@ -1,7 +1,13 @@
 import styles from "./footer.component.module.css";
 import banner from "../../../assets/Footer Banner.webp";
 
-import { SiIndeed, SiBluesky, SiYoutube, SiReddit, SiInstagram } from "react-icons/si";
+import {
+  SiIndeed,
+  SiBluesky,
+  SiYoutube,
+  SiReddit,
+  SiInstagram,
+} from "react-icons/si";
 
 const follow = [
   {
@@ -28,6 +34,11 @@ const follow = [
     label: "Instagram",
     href: "https://www.instagram.com/houseofreddragon/",
     Icon: SiInstagram,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61597810344731",
+    Icon: SiFacebook,
   },
 ];
 
@@ -56,7 +67,10 @@ function Footer() {
         </div>
       </div>
       <div className={styles["footer-copyright"]}>
-        <div className={styles["footer-top"]} onClick={() => scrollTo("splash")}>
+        <div
+          className={styles["footer-top"]}
+          onClick={() => scrollTo("splash")}
+        >
           TOP
         </div>
         <div className={styles["footer-pangeneses"]}>© 2026 Pangeneses</div>
