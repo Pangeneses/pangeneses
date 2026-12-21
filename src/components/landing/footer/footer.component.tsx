@@ -7,6 +7,7 @@ import {
   SiYoutube,
   SiReddit,
   SiInstagram,
+  SiFacebook,
 } from "react-icons/si";
 
 const follow = [
