@@ -3,17 +3,12 @@ import styles from "./projects.component.module.css";
 import Frame from "../../widgets/frame/frame.component";
 import Preview from "../../widgets/preview/preview.component";
 
-const placeholder =
-  "data:image/svg+xml;utf8," +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200"><rect width="320" height="200" fill="rgb(50,50,55)"/><text x="160" y="108" font-family="sans-serif" font-size="18" fill="rgb(120,120,130)" text-anchor="middle">Image</text></svg>',
-  );
-
 import project001 from "../../../assets/project001/project 001.webp";
 import project002 from "../../../assets/project002/project 002.webp";
 import project003 from "../../../assets/project003/project 003.webp";
 import project004 from "../../../assets/project004/project 004.webp";
 import project005 from "../../../assets/project005/project 005.webp";
+import project006 from "../../../assets/project006/project 006.webp";
 
 const projects = [
   {
@@ -52,9 +47,10 @@ const projects = [
     to: "/projects/five",
   },
   {
-    title: "Project Six",
-    description: "Short description of the project.",
-    image: placeholder,
+    title: "CAM",
+    description:
+      "A G-code simulator in Angular and Three.js. Watch a program cut the block on 3 to 5 axes, catch crashes before they reach a machine, and print the setup sheet.",
+    image: project006,
     to: "/projects/six",
   },
 ];

@@ -22,8 +22,12 @@
 }
 
 .header-item {
-  flex: 0 0 10rem;
+  flex: 0 0 9rem; /* eleven of them have to fit beside the emblem */
   font-size: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 

@@ -5,8 +5,14 @@ import emblem from "../../../assets/Emblem.webp";
 
 const sections = [
   { id: 'contact', label: 'Contact' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'stack', label: 'Stack' },
+  { id: 'roadmap', label: 'Roadmap' },
+  { id: 'architecture', label: 'Architecture' },
+  { id: 'setup', label: 'Setup' },
+  { id: 'checks', label: 'Checks' },
+  { id: 'fiveaxis', label: '5 Axis' },
+  { id: 'cutting', label: 'Cutting' },
+  { id: 'gcode', label: 'G-code' },
+  { id: 'simulator', label: 'Simulator' },
   { id: 'about', label: 'About' },
   { id: 'splash', label: 'Home' },
 ]
